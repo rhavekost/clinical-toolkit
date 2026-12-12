@@ -1,5 +1,15 @@
 # Clinical Toolkit
 
+> **Archived. These skills now live in the KostLabs skills marketplace: https://github.com/kost-labs/skills**
+> (`/plugin marketplace add kost-labs/skills`, then `/plugin install clinical@kostlabs`).
+>
+> Fixed there, not here:
+> - **K10 scoring bug.** This repo scores K10 items 0-4 (total 0-40) but uses cutoffs meant for
+>   1-5 coding (total 10-50), which under-classifies distress. Use 1-5 coding with these cutoffs.
+> - **Licensing.** DAST-10 and C-SSRS item wording is copyrighted and has been replaced with domain
+>   labels and links to the official forms; third-party terms are listed in `THIRD_PARTY.md` there.
+
+
 **Version:** 2.5.0
 **Status:** ✅ Production Ready - All Core Features Implemented
 **License:** MIT
